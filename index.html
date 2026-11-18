@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sreekanth Beere — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sreekanth Beere — B.Tech CSE student at SASTRA Deemed University, AI Prompt Engineer, and Effective AI Tool User."
+  />
+  <meta property="og:title" content="Sreekanth Beere — Portfolio" />
+  <meta
+    property="og:description"
+    content="B.Tech CSE Undergraduate | AI Prompt Engineer & Effective AI Tool User | Projects, Hackathons & Skills."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Sreekanth Beere</a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#hackathons">Hackathons</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-btn"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container">
+        <p class="eyebrow">Bangalore · Trichy, India</p>
+        <h1 class="hero-title">Sreekanth Beere</h1>
+        <p class="hero-role">AI Prompt Engineer &amp; Effective AI Tool User</p>
+        <p class="hero-summary">
+          2nd-year B.Tech Computer Science &amp; Engineering student at
+          <strong>SASTRA Deemed University</strong>. I build practical software and
+          AI-assisted solutions using C++, Java, and modern Generative AI workflows,
+          with a focus on turning real-world ideas into clean, working products.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+
+        <div class="social-row">
+          <a href="https://github.com/229003021-spec" target="_blank" rel="noopener noreferrer" class="text-link">
+            GitHub ↗
+          </a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a href="https://www.linkedin.com/in/sreekanth-beere-24bb0b38a/" target="_blank" rel="noopener noreferrer" class="text-link">
+            LinkedIn ↗
+          </a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a href="mailto:229003021@sastra.ac.in" class="text-link">
+            229003021@sastra.ac.in
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About &amp; Education</h2>
+
+        <div class="two-col">
+          <div class="prose">
+            <p>
+              I'm an undergraduate computer science student curious about how
+              strong programming fundamentals and practical Generative AI tools
+              can work together to solve everyday problems faster.
+            </p>
+            <p>
+              Alongside coursework in C++, Java, and data science, I actively
+              participate in national hackathons, contribute as a Technical Member
+              of the Coders Club, and experiment extensively with prompt
+              engineering and AI-assisted workflows.
+            </p>
+          </div>
+
+          <div class="card edu-card">
+            <div class="card-meta">2025 – 2029</div>
+            <h3 class="card-title">SASTRA Deemed University</h3>
+            <p class="card-subtitle">B.Tech in Computer Science &amp; Engineering</p>
+            <ul class="detail-list">
+              <li><strong>CGPA:</strong> 8.125 / 10</li>
+              <li><strong>Minors:</strong> Data Science for Engineers · Product &amp; Supply Chain Management</li>
+              <li><strong>Certification:</strong> Generative AI &amp; Prompt Engineering Certificate</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Projects</h2>
+          <a href="https://github.com/229003021-spec" target="_blank" rel="noopener noreferrer" class="text-link">
+            More on GitHub ↗
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="badge">Agentic AI Hackathon</span>
+              <a
+                href="https://229003021-spec.github.io/Travel_pilot/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Live Demo ↗
+              </a>
+            </div>
+            <h3 class="card-title">TravelPilot</h3>
+            <p class="card-desc">
+              AI-assisted travel planner that dynamically adapts itineraries to
+              disruptions such as weather changes, road conditions, and venue
+              availability, recommending optimized routes and alternatives.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Generative AI</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Web App</span>
+              <span class="tag">GitHub Pages</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="badge">HackDevengers 2.0</span>
+              <a
+                href="https://finpilot-devengers-sreekanth.streamlit.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Live Demo ↗
+              </a>
+            </div>
+            <h3 class="card-title">FinPilot</h3>
+            <p class="card-desc">
+              Personal finance decision support agent built to help users
+              analyze spending patterns, recurring payments, financial
+              obligations, and savings goals through AI-assisted insights.
+            </p>
+            <div class="tag-row">
+              <span class="tag">AI Agent</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="badge">Campus Utility</span>
+              <a
+                href="https://229003021-spec.github.io/hall_finder/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Live Demo ↗
+              </a>
+            </div>
+            <h3 class="card-title">Hall Finder</h3>
+            <p class="card-desc">
+              Web application designed for students and faculty to locate
+              available academic classrooms and halls by day, time, and floor
+              through a simple, structured interface.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Web Development</span>
+              <span class="tag">Structured Data</span>
+              <span class="tag">GitHub Pages</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="badge">AstroBit · IIT Tirupati</span>
+              <span class="project-status">Hackathon Project</span>
+            </div>
+            <h3 class="card-title">Exoplanet Transit Detection</h3>
+            <p class="card-desc">
+              Machine learning project developed collaboratively during the
+              AstroBit Computational Astronomy Hackathon at IIT Tirupati to
+              detect exoplanet transit signals from astronomical data.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Data Processing</span>
+              <span class="tag">Computational Astronomy</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="badge">In Progress</span>
+              <span class="project-status">Personal Project</span>
+            </div>
+            <h3 class="card-title">The Last Decision</h3>
+            <p class="card-desc">
+              Interactive console-based C++ game featuring multiple levels,
+              puzzles, and branching decisions — built to sharpen structured
+              control flow, modular design, and debugging skills.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C++</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Game Logic</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hackathons & Communities -->
+    <section id="hackathons" class="section">
+      <div class="container">
+        <h2 class="section-title">Hackathons &amp; Communities</h2>
+
+        <div class="two-col">
+          <div>
+            <h3 class="subsection-title">Hackathons</h3>
+            <ul class="clean-list">
+              <li class="list-item">
+                <div>
+                  <strong>AstroBit: Computational Astronomy Hackathon</strong>
+                  <span class="muted">IIT Tirupati · 2026</span>
+                </div>
+              </li>
+              <li class="list-item">
+                <div>
+                  <strong>Agentic AI Hackathon</strong>
+                  <span class="muted">Product Space · Built TravelPilot</span>
+                </div>
+              </li>
+              <li class="list-item">
+                <div>
+                  <strong>2nd LaserHacks Hackathon 2026</strong>
+                  <span class="muted">Participant · 2026</span>
+                </div>
+              </li>
+              <li class="list-item">
+                <div>
+                  <strong>Open Innovation Hackathon</strong>
+                  <span class="muted">Participant</span>
+                </div>
+              </li>
+              <li class="list-item">
+                <div>
+                  <strong>HackDevengers 2.0</strong>
+                  <span class="muted">Built FinPilot</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="subsection-title">Clubs &amp; Certifications</h3>
+            <ul class="clean-list">
+              <li class="list-item">
+                <div>
+                  <strong>Coders Club — Technical Member</strong>
+                  <span class="muted">SASTRA Deemed University</span>
+                </div>
+              </li>
+              <li class="list-item">
+                <div>
+                  <strong>Generative AI &amp; Prompt Engineering</strong>
+                  <span class="muted">Certification</span>
+                </div>
+              </li>
+              <li class="list-item">
+                <div>
+                  <strong>National Service Scheme (NSS)</strong>
+                  <span class="muted">Student Volunteer</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="card skill-group">
+            <h3 class="skill-heading">Programming</h3>
+            <div class="tag-row">
+              <span class="tag">C++</span>
+              <span class="tag">Java</span>
+              <span class="tag">C</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3 class="skill-heading">AI &amp; Prompting</h3>
+            <div class="tag-row">
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Generative AI Tools</span>
+              <span class="tag">AI-Assisted Workflows</span>
+              <span class="tag">Iterative Visual Creation</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3 class="skill-heading">Tools &amp; Platforms</h3>
+            <div class="tag-row">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">GitHub Pages</span>
+              <span class="tag">Web Fundamentals</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3 class="skill-heading">Core Foundations</h3>
+            <div class="tag-row">
+              <span class="tag">Object-Oriented Programming</span>
+              <span class="tag">Data Structures &amp; Algorithms</span>
+              <span class="tag">Debugging &amp; Testing</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="card contact-card">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="contact-text">
+            Open to internships, hackathons, collaborative projects, and
+            conversations around software development and applied AI.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:229003021@sastra.ac.in" class="btn btn-primary">
+              Email Me
+            </a>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="copy-email"
+              data-email="229003021@sastra.ac.in"
+            >
+              Copy Email
+            </button>
+            <a
+              href="https://www.linkedin.com/in/sreekanth-beere-24bb0b38a/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn ↗
+            </a>
+            <a
+              href="https://github.com/229003021-spec"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sreekanth Beere</p>
+      <p class="muted">Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
